@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    background-color: #0f0f0f;
+    color: #eaeaea;
+    font-family: Arial, sans-serif;
+}
+
+.hrefs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* center layout */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* textarea editor */
+textarea {
+    width: 90%;
+    max-width: 900px;
+    height: 75vh;
+
+    background-color: #1a1a1a;
+    color: #eaeaea;
+
+    border: 1px solid #333;
+    border-radius: 10px;
+
+    padding: 15px;
+    font-size: 16px;
+    line-height: 1.5;
+
+    resize: none; /* removes manual resizing */
+    outline: none;
+}
+
+/* focus effect */
+textarea:focus {
+    border-color: #555;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+/* button */
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+
+    background-color: #222;
+    color: #eaeaea;
+
+    border: 1px solid #333;
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2a2a2a;
+}

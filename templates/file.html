@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href=" {{ url_for('static', filename=css_file) }}">
+    </head>
+    <body>
+        <div class="hrefs">
+            <a href="/editor/1"><button type="button">Editor 1</button></a>
+            <a href="/editor/2"><button type="button">Editor 2</button></a>
+            <a href="/editor/3"><button type="button">Editor 3</button></a>
+        </div>
+        <form method="POST">
+            <textarea name="dascontent">{{ content }}</textarea>
+            <button type="submit">Save</button>
+        </form>
+    </body>
+</html>
