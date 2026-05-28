@@ -81,5 +81,3 @@ def editor(editor_id):
         css_file="file.css",
         editor_id=editor_id
     )
-if __name__ == "__main__":
-    app.run(debug=True)
